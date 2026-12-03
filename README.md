@@ -1,2 +1,0 @@
-# anomali
-tebak apa hayo
